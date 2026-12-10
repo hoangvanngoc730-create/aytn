@@ -1,36 +1,37 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-cruise-lines-for-first-timers",
+    "title": "Best Cruise Lines for First-Time Cruisers (2026 Guide)",
+    "date": "2026-12-08",
+    "category": "cruise-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "cruise",
+      "first-timers",
+      "comparison",
+      "beginners"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "All Your Travel Team",
+    "featuredImage": "https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjcnVpc2UlMjBzaGlwJTIwb2NlYW58ZW58MHwwfHx8MTc5NjkxNzMzNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Choosing your first cruise line matters more than the itinerary. We compare the major lines on price, food, crowds and onboard vibe so your maiden voyage goes right.",
+    "content": "# Best Cruise Lines for First-Time Cruisers (2026 Guide)\n\nBooking your first cruise is exciting — and slightly nerve-racking. Pick the wrong line and you can end up queueing for everything; pick the right one and you'll wonder why you waited so long. After years of comparing ships, cabins and buffet queues, here's how the major lines actually differ for first-timers.\n\n## Quick Comparison\n\n| Cruise line | Best for | Typical 7-night price | Vibe |\n|---|---|---|---|\n| Royal Caribbean | First-timers who want activities | Mid-range | Big ships, lots to do |\n| MSC Cruises | Budget-conscious Europeans | Lower | International, lively |\n| Norwegian | Flexible diners | Mid-range | No fixed seating |\n| P&O Cruises | British first-timers | Mid-range | Familiar, relaxed |\n| Celebrity | Quieter, food-led trips | Higher | Modern, upscale |\n\n## What Actually Matters on a First Cruise\n\n**Ship size.** Mega-ships (5,000+ guests) feel like floating resorts — water slides, ice rinks, twenty bars. If crowds stress you out, start with a mid-size ship of 2,000–3,000 guests.\n\n**Drinks and dining packages.** Read the fine print before sailing. Many lines now bundle drinks, Wi-Fi and tips; if you drink little, the bundle is a poor deal. First-timers routinely overpay here.\n\n**Cabin choice.** An inside cabin saves serious money, but many first-timers regret no daylight. Our advice for a first sailing: pay the small upgrade to an outside cabin, skip the balcony until you know you love cruising.\n\n## Our Pick for Most First-Timers\n\nFor a first voyage, a mid-size Royal Caribbean or P&O ship on a 7-night Mediterranean or Caribbean itinerary hits the sweet spot: enough activities to fill sea days, short enough to test whether cruising suits you, and forgiving if you book the wrong cabin.\n\n**Skip it if:** you hate queues at peak times, you travel for food above all else, or you want silence — a small luxury ship (or a land holiday) will serve you better.\n\n## Verdict\n\nCruising rewards a little research. Match the line to your temperament, book early for cabin choice, and treat the first trip as a scouting mission. Check back soon — we're publishing ship-by-ship reviews with deck maps, cabin picks and honest food verdicts.\n\n---\n\n*Cover photo: Photo by Alonso Reyes on Unsplash*",
+    "rating": 4.6,
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "uk-holiday-on-a-budget",
+    "title": "How to Plan a UK Holiday on a Budget (Without Missing Out)",
+    "date": "2026-12-09",
+    "category": "travel-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "uk travel",
+      "budget",
+      "planning",
+      "staycation"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "All Your Travel Team",
+    "featuredImage": "https://images.unsplash.com/photo-1599640842225-85d111c60e6b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjcnVpc2UlMjBzaGlwJTIwb2NlYW58ZW58MHwwfHx8MTc5NjkxNzMzNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "A practical planning framework for affordable UK breaks: when to book, how to travel cheaply, and where the money is actually worth spending.",
+    "content": "# How to Plan a UK Holiday on a Budget (Without Missing Out)\n\nThe UK is expensive at the height of summer — and shockingly reasonable if you plan around it. This is the framework we use for every budget break, whether it's a coastal weekend or a week in the Highlands.\n\n## 1. Pick the Right Dates\n\nSchool holidays double accommodation prices in popular spots. If your dates are flexible, aim for **late June or early September** — same weather odds, half the price. Midweek stays (Monday–Thursday) are routinely 30–40% cheaper than weekends.\n\n## 2. Decide Transport Before Accommodation\n\n| Mode | Sweet spot | Watch out for |\n|---|---|---|\n| Train | Booked 6–12 weeks ahead with a railcard | Walk-up fares |\n| Car | Rural areas, family groups | Fuel + parking in cities |\n| Coach | City-to-city on a shoestring | Slow for long distances |\n\nA railcard pays for itself in one or two long journeys — and it applies to off-peak fares almost everywhere.\n\n## 3. Where to Spend, Where to Save\n\n**Spend on:** location. A basic room five minutes from the coast beats a luxury room a bus ride away.\n\n**Save on:** food. Self-catering with one restaurant meal a day is the single biggest money-saver on UK trips. Farm shops and market towns eat better than most hotel restaurants anyway.\n\n**Save on:** attractions. Most National Trust and English Heritage sites have free or low-cost equivalents — public beaches, cathedrals, walking routes. Buy entry only for the two things you actually care about.\n\n## 4. A Sample Budget\n\nA 3-night September break in North Yorkshire, for two: self-catering cottage midweek (£240), railcard train fares (£90), food (£80), one paid attraction (£30). Under £450 total — for a trip that feels twice the price in August.\n\n## The Takeaway\n\nBudget UK travel is mostly a scheduling game, not a sacrifice game. Shift the dates, pick transport early, self-cater — then spend what you saved on the one experience that matters to you.\n\n---\n\n*Cover photo: Photo by Georgy Trofimov on Unsplash*",
     "pinned": false
   }
 ]
