@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'uk-holidays',
       description: 'UK Holiday Ideas articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Cruise Deals & Offers',
+      slug: 'cruise-deals',
+      description: 'Cruise Deals & Offers articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Packing & Travel Tips',
+      slug: 'packing-tips',
+      description: 'Packing & Travel Tips articles and buying advice',
+    },
   ],
 };
 

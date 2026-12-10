@@ -32,5 +32,27 @@
       "uk weekend breaks",
       "cheap uk holidays"
     ]
+  },
+  {
+    "slug": "cruise-deals",
+    "name": "Cruise Deals & Offers",
+    "keywords": [
+      "cruise deals this week",
+      "cruise discount tips",
+      "when cruise sales happen",
+      "cheap cruise hacks",
+      "last minute cruise deals"
+    ]
+  },
+  {
+    "slug": "packing-tips",
+    "name": "Packing & Travel Tips",
+    "keywords": [
+      "cruise packing list",
+      "carry on packing tips",
+      "travel packing hacks",
+      "what to pack for travel",
+      "packing light guide"
+    ]
   }
 ]
