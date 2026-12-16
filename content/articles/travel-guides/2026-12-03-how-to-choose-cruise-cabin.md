@@ -6,7 +6,7 @@ category: "travel-guides"
 author: "All Your Travel Team"
 date: "2026-12-03"
 tags: ["cruise", "cabins", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnxlbnwwfDB8fHwxNzk2OTE4ODU2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/travel-guides/seed_8d35aa5057.jpg"
 ---
 
 # How to Choose a Cruise Cabin Without Regretting It

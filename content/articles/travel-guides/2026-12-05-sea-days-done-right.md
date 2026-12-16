@@ -6,7 +6,7 @@ category: "travel-guides"
 author: "All Your Travel Team"
 date: "2026-12-05"
 tags: ["cruise", "sea days", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1783443076547-fb9cb67224a0?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnxlbnwwfDB8fHwxNzk2OTE4ODU2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/travel-guides/seed_4119753a66.jpg"
 ---
 
 # Sea Days Done Right: An Hour-by-Hour Game Plan

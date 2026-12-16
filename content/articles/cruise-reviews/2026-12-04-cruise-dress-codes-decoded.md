@@ -7,7 +7,7 @@ author: "All Your Travel Team"
 date: "2026-12-04"
 tags: ["cruise", "packing", "dress codes"]
 rating: 4.2
-featuredImage: "https://images.unsplash.com/photo-1614088459293-5669fadc3448?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnxlbnwwfDB8fHwxNzk2OTE4ODU2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/cruise-reviews/seed_735b2f0260.jpg"
 ---
 
 # Cruise Dress Codes Decoded: What to Actually Pack

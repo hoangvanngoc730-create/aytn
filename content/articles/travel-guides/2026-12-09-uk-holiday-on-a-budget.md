@@ -6,7 +6,7 @@ category: "travel-guides"
 author: "All Your Travel Team"
 date: "2026-12-09"
 tags: ["uk travel", "budget", "planning", "staycation"]
-featuredImage: "https://images.unsplash.com/photo-1599640842225-85d111c60e6b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjcnVpc2UlMjBzaGlwJTIwb2NlYW58ZW58MHwwfHx8MTc5NjkxNzMzNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/travel-guides/seed_8f6d657d3d.jpg"
 ---
 
 # How to Plan a UK Holiday on a Budget (Without Missing Out)

@@ -7,7 +7,7 @@ author: "All Your Travel Team"
 date: "2026-12-08"
 tags: ["cruise", "first-timers", "comparison", "beginners"]
 rating: 4.6
-featuredImage: "https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjcnVpc2UlMjBzaGlwJTIwb2NlYW58ZW58MHwwfHx8MTc5NjkxNzMzNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/cruise-reviews/seed_16e8f0f02a.jpg"
 pinned: true
 ---
 

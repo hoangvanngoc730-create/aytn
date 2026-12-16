@@ -6,7 +6,7 @@ category: "packing-tips"
 author: "All Your Travel Team"
 date: "2026-12-02"
 tags: ["packing", "list", "travel tips"]
-featuredImage: "https://images.unsplash.com/photo-1667604963377-93dda0e11b1b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjcnVpc2UlMjBzaGlwJTIwZGVja3xlbnwwfDB8fHwxNzk2OTIxODkwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/packing-tips/seed_0f7da1575f.jpg"
 ---
 
 # The Universal Packing List: 15 Items That Cover Everything

@@ -6,7 +6,7 @@ category: "cruise-deals"
 author: "All Your Travel Team"
 date: "2026-12-01"
 tags: ["cruise deals", "pricing", "booking"]
-featuredImage: "https://images.unsplash.com/photo-1685101260406-5c7ad28ca00b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjcnVpc2UlMjBzaGlwJTIwZGVja3xlbnwwfDB8fHwxNzk2OTIxODkwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/cruise-deals/seed_c2307877a1.jpg"
 ---
 
 # How Cruise Pricing Actually Works
