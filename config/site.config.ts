@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Cruise Reviews',
       slug: 'cruise-reviews',
-      description: 'Cruise Reviews articles and buying advice',
+      description: 'Cruise line and ship reviews from real itineraries',
     },
     {
       id: 'category-2',
-      name: 'Travel Planning Guides',
-      slug: 'travel-guides',
-      description: 'Travel Planning Guides articles and buying advice',
+      name: 'Best Cruise Picks',
+      slug: 'best-cruise-picks',
+      description: 'Top-rated cruises by route, budget and traveller type',
     },
     {
       id: 'category-3',
-      name: 'UK Holiday Ideas',
-      slug: 'uk-holidays',
-      description: 'UK Holiday Ideas articles and buying advice',
+      name: 'Travel Planning Guides',
+      slug: 'travel-guides',
+      description: 'Practical guides for planning UK and overseas trips',
     },
     {
       id: 'category-4',
-      name: 'Cruise Deals & Offers',
-      slug: 'cruise-deals',
-      description: 'Cruise Deals & Offers articles and buying advice',
+      name: 'Travel Gear Reviews',
+      slug: 'travel-gear-reviews',
+      description: 'Luggage and travel gear tested side by side',
     },
     {
       id: 'category-5',
-      name: 'Packing & Travel Tips',
-      slug: 'packing-tips',
-      description: 'Packing & Travel Tips articles and buying advice',
+      name: 'UK Breaks',
+      slug: 'uk-holidays',
+      description: 'UK holiday comparisons and staycation value picks',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

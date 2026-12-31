@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["cruise","review"],
-    guides: ["travel","guide","holiday"],
+    destinations: ["cruise","review","best-cruise","travel-gear"],
+    guides: ["guide","uk-holidays","planning"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Cruise Reviews & Holiday Deals',
-    heroFallbackDescription: 'Independent cruise reviews, holiday deals and travel planning guides.',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from All Your Travel Needs.',
     heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Featured',
-    featuredTitle: 'Featured Voyages',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'At Sea',
-    destinationsTitle: 'Cruise Line Reviews',
-    destinationsSubtitle: 'Ships, lines and itineraries reviewed side by side',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Best Cruise Picks tested side by side, priced honestly',
 
-    guidesEyebrow: 'Plan',
-    guidesTitle: 'Travel Planning Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Travel Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Charting Your Course',
-    emptyStateDescription: 'Our editors are preparing cruise reviews and holiday guides. Check back soon.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Sail Smarter, Pay Less',
-    newsletterDescription: 'Cruise deals, itinerary ideas and planning tips delivered fortnightly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

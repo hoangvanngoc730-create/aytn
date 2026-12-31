@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "cruise-reviews",
-    "name": "Cruise Reviews",
-    "keywords": [
-      "best cruise lines",
-      "cruise line comparison",
-      "cruise ship review",
-      "cruise deals 2026",
-      "family cruise tips",
-      "first time cruiser guide"
-    ]
-  },
-  {
-    "slug": "travel-guides",
-    "name": "Travel Planning Guides",
-    "keywords": [
-      "travel planning checklist",
-      "holiday planning guide",
-      "budget travel tips",
-      "cruise packing guide",
-      "travel insurance tips"
-    ]
-  },
-  {
-    "slug": "uk-holidays",
-    "name": "UK Holiday Ideas",
-    "keywords": [
-      "uk holiday deals",
-      "uk city breaks",
-      "staycation ideas",
-      "uk weekend breaks",
-      "cheap uk holidays"
-    ]
-  },
-  {
-    "slug": "cruise-deals",
-    "name": "Cruise Deals & Offers",
-    "keywords": [
-      "cruise deals this week",
-      "cruise discount tips",
-      "when cruise sales happen",
-      "cheap cruise hacks",
-      "last minute cruise deals"
-    ]
-  },
-  {
-    "slug": "packing-tips",
-    "name": "Packing & Travel Tips",
-    "keywords": [
-      "cruise packing list",
-      "carry on packing tips",
-      "travel packing hacks",
-      "what to pack for travel",
-      "packing light guide"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "cruises and UK travel",
+  "rss_sources": [
+    "https://www.cntraveler.com/feed/rss",
+    "https://www.nomadicmatt.com/feed/",
+    "https://handluggageonly.co.uk/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "cruise-reviews",
+      "name": "Cruise Reviews",
+      "keywords": [
+        "cruise line review",
+        "ship review honest verdict",
+        "cruise worth the money",
+        "small vs large cruise ship",
+        "cruise cabin comparison"
+      ]
+    },
+    {
+      "slug": "best-cruise-picks",
+      "name": "Best Cruise Picks",
+      "keywords": [
+        "best value cruise lines",
+        "best cruise for first timers",
+        "best UK departure cruises",
+        "best budget mediterranean cruise",
+        "best family cruise picks"
+      ]
+    },
+    {
+      "slug": "travel-guides",
+      "name": "Travel Planning Guides",
+      "keywords": [
+        "how to plan a cruise holiday",
+        "travel booking checklist",
+        "cruise packing guide",
+        "shore excursion guide",
+        "travel insurance explained"
+      ]
+    },
+    {
+      "slug": "travel-gear-reviews",
+      "name": "Travel Gear Reviews",
+      "keywords": [
+        "carry on luggage comparison",
+        "best travel backpack review",
+        "packing cube worth it",
+        "travel adapter buying guide",
+        "suitcase brand comparison"
+      ]
+    },
+    {
+      "slug": "uk-holidays",
+      "name": "UK Breaks",
+      "keywords": [
+        "uk staycation value picks",
+        "uk holiday park comparison",
+        "best uk city break",
+        "uk vs abroad holiday cost",
+        "best uk coastal breaks"
+      ]
+    }
+  ]
+}
