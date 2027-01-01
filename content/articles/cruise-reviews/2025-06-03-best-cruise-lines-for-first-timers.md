@@ -1,5 +1,5 @@
 ---
-title: "Best Cruise Lines for First-Time Cruisers (2025 Guide)"
+title: "Best Cruise Lines for First-Time Cruisers"
 slug: "best-cruise-lines-for-first-timers"
 excerpt: "Choosing your first cruise line matters more than the itinerary. We compare the major lines on price, food, crowds and onboard vibe so your maiden voyage goes right."
 category: "cruise-reviews"

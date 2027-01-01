@@ -1,5 +1,5 @@
 ---
-title: "How to Plan a UK Holiday on a Budget (Without Missing Out)"
+title: "How to Plan a UK Holiday on a Budget (Without Missing Out"
 slug: "uk-holiday-on-a-budget"
 excerpt: "A practical planning framework for affordable UK breaks: when to book, how to travel cheaply, and where the money is actually worth spending."
 category: "travel-guides"
